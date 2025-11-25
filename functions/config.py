@@ -1,0 +1,3 @@
+MAX_ITERS = 20
+WORKING_DIR = "./calculator"
+MAX_CHARS = 10000
